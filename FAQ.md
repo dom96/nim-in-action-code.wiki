@@ -1,4 +1,3 @@
-# FAQ
 
 This lists some commonly asked questions regarding the content of the book.
 
